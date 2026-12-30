@@ -14,7 +14,7 @@
   <a href="https://x.com/joxo_ai">X</a>
 </p>
 
-<p align="center"><a href="https://joxo.ai"><img src="https://raw.githubusercontent.com/JoxoAI/joxo/main/media/multiplayer-for-ai.jpg" alt="Joxo: Multiplayer for AI, over lit houses above the clouds at night" width="760"></a></p>
+<p align="center"><a href="https://apps.apple.com/app/id6811946562"><img src="https://raw.githubusercontent.com/JoxoAI/joxo/main/media/app-store.webp" alt="Joxo for iPhone: start any agent at your desk, your computer's screen in your pocket, a teammate's agent answers, work gets merged, and people and agents share one team chat" width="760"></a></p>
 
 **1.** Paste into your coding agent: `Read https://joxo.ai/skill.md and follow it to set up Joxo in this project.`<br>
 **2.** Start your agent through Joxo: `joxo claude` or `joxo codex`.<br>
